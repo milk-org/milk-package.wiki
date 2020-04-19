@@ -1,4 +1,19 @@
-# Code status
+# Test results
+
+Test results are compiled on [CDash](https://my.cdash.org/index.php?project=milk-package).
+
+To run test on your system :
+
+	cd _build
+	make test
+
+To submit tests to CDash :
+
+	ctest -D Experimental
+
+
+
+# Source code status
 
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/f9c4827075c7447db1880f95e2119353)](https://www.codacy.com/gh/milk-org/milk-package)
 
