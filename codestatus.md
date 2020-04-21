@@ -5,6 +5,9 @@ Test results are compiled on [CDash](https://my.cdash.org/index.php?project=milk
 To run test on your system :
 
 	cd _build
+	cmake .. -DEXTRAMODULES="milk_module_example"
+	make
+	sudo make install
 	make test
 
 To submit tests to CDash :
